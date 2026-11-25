@@ -1,0 +1,4 @@
+- insert:
+    - id: markdown-viewer
+      name: '@local/markdown-viewer'
+      config: {}

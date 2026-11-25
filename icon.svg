@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Markdown Viewer">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1f6feb"/>
+  <path d="M15 22h4.4l5.1 9.4 5.1-9.4H34v20h-4.2V30.4L24.5 39l-5.3-8.6V42H15z" fill="#ffffff"/>
+  <path d="M42 22h4v11.4l3.4-3.4 2.9 2.9L44 41.3l-8.3-8.4 2.9-2.9 3.4 3.4z" fill="#ffffff" opacity="0.92"/>
+</svg>
